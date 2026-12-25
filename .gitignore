@@ -23,3 +23,7 @@
 
 # Static site created by "composer export-site"
 /dist/
+/AGENTS.md
+/compose.yaml
+/compose.override.yaml
+/.symfony.local.yaml
