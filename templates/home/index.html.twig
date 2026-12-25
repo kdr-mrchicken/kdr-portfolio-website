@@ -1,0 +1,21 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    {{ include('home/_header.html.twig') }}
+
+    <main>
+        <div id="smooth-wrapper">
+            <div id="smooth-content">
+                {{ include('home/_profile_sidebar.html.twig') }}
+                {{ include('home/_introduction.html.twig') }}
+                {{ include('home/_about_me.html.twig') }}
+                {{ include('home/_services.html.twig') }}
+                {{ include('home/_pro_experiences.html.twig') }}
+                {{ include('home/_pro_skills.html.twig') }}
+                {{ include('home/_training.html.twig') }}
+                {{ include('home/_projects.html.twig') }}
+                {{ include('home/_legal_notice.html.twig') }}
+            </div>
+        </div>
+    </main>
+{% endblock %}

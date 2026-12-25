@@ -1,0 +1,13 @@
+{% set animations = ['fade_from_left', 'fade_from_top', 'fade_from_right', 'fade_from_bottom'] %}
+<div class="row pro-skills-list text-center">
+    {% for skill in skills %}
+        <div class="col-md-3 scroll-animation" data-animation="{{ animations[loop.index0 % 4] }}">
+            <div class="pro-skills-item">
+                <div class="pro-skills-logo mb-3">
+                    <img class="object-fit-contain" src="{{ asset('images/' ~ skill.image) }}" alt="Logo {{ skill.name }}" width="{{ skill.width }}" height="{{ skill.height }}" loading="lazy" decoding="async">
+                </div>
+                <p class="pro-skills-name m-0 text-white">{{ skill.name }}</p>
+            </div>
+        </div>
+    {% endfor %}
+</div>

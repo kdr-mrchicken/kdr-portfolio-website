@@ -1,0 +1,51 @@
+{% set menu = [
+    { target: 'introduction', label: 'Introduction', icon: 'las la-home' },
+    { target: 'about-me', label: 'À propos de moi', icon: 'lar la-user' },
+    { target: 'services', label: 'Services', icon: 'las la-tools' },
+    { target: 'pro-experiences', label: 'Expériences professionnelles', icon: 'las la-briefcase' },
+    { target: 'pro-skills', label: 'Compétences professionnelles', icon: 'las la-shapes' },
+    { target: 'training', label: 'Formations', icon: 'las la-graduation-cap' },
+    { target: 'projects', label: 'Projets', icon: 'las la-grip-vertical' },
+] %}
+<header>
+    <button type="button" class="menu-toggle rounded-circle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="la-bars"></span>
+        <span class="la-bars"></span>
+        <span class="la-bars"></span>
+    </button>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="overlay position-absolute w-100 h-100 z-n1 opacity-50"></div>
+        <div class="mobile-menu-panel">
+            <div class="w-50 m-auto">
+                <ul class="menu scroll-nav-mobile d-flex mb-5 border-0">
+                    {% for item in menu %}
+                        <li>
+                            <a class="scroll-to d-flex align-items-center" href="#{{ item.target }}" aria-label="{{ item.label }}">
+                                <i class="{{ item.icon }}" aria-hidden="true"></i> <span class="p-0 bg-transparent text-nowrap">{{ item.label }}</span>
+                            </a>
+                        </li>
+                    {% endfor %}
+                    <li>
+                        <a class="d-flex align-items-center legal-notice-trigger" href="#legal-notice" role="button" aria-haspopup="dialog" aria-label="Mentions légales">
+                            <i class="las la-balance-scale" aria-hidden="true"></i> <span class="p-0 bg-transparent text-nowrap">Mentions légales</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <ul class="menu scroll-nav d-flex py-4 px-0 z-1 text-center rounded-5">
+        {% for item in menu %}
+            <li>
+                <a class="scroll-to" href="#{{ item.target }}" aria-label="{{ item.label }}">
+                    <span class="rounded-1 text-nowrap text-white">{{ item.label }}</span> <i class="{{ item.icon }}" aria-hidden="true"></i>
+                </a>
+            </li>
+        {% endfor %}
+        <li>
+            <a class="legal-notice-trigger" href="#legal-notice" role="button" aria-haspopup="dialog" aria-label="Mentions légales">
+                <span class="rounded-1 text-nowrap text-white">Mentions légales</span> <i class="las la-balance-scale" aria-hidden="true"></i>
+            </a>
+        </li>
+    </ul>
+</header>

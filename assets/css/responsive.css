@@ -1,0 +1,281 @@
+@media (max-width: 991.98px) {
+  .menu {
+    display: none !important;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu {
+    display: flex !important;
+  }
+
+  .profile-sidebar {
+    position: relative !important;
+    max-width: 47.938em;
+    top: 0;
+    left: 0;
+    margin-top: 1.25em;
+    padding: 2em !important;
+    transform: translateY(0);
+  }
+
+  .responsive-container {
+    max-width: 768px;
+  }
+
+  .content-width {
+    max-width: 100%;
+  }
+
+  .introduction-content .introduction-facts {
+    justify-content: center;
+  }
+
+  .introduction-content > p {
+    max-width: 100%;
+  }
+
+  .pro-experiences-section,
+  .training-section,
+  .about-me-section {
+    padding-bottom: 50px;
+  }
+
+  .about-me-section .about-me-content p {
+    max-width: 100%;
+  }
+
+  .services-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .services-list .services-item {
+    margin-bottom: 0;
+    padding: 30px;
+    width: 100%;
+  }
+
+  .services-list .services-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .services-list .services-item p {
+    margin-bottom: 25px;
+  }
+
+  .services-list .services-item i {
+    font-size: 20px;
+    top: 25px;
+    right: 20px;
+  }
+
+  .menu-toggle {
+    visibility: visible;
+    position: fixed;
+    top: 1.75em;
+    right: 1.75em;
+    height: 3.5em;
+    width: 3.5em;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #575757;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    background: #130e0a;
+    z-index: 14;
+  }
+
+  .menu-toggle span {
+    height: 2px;
+    width: 1.25em;
+    display: block;
+    background: white;
+    transition: 0.3s;
+  }
+
+  .menu-toggle:hover {
+    border-color: var(--primary_color);
+  }
+
+  .menu-toggle:hover span {
+    background: var(--primary_color);
+  }
+
+  .mobile-menu {
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    z-index: 14;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.2s;
+  }
+
+  .mobile-menu.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .mobile-menu .mobile-menu-panel {
+    max-width: 50%;
+    height: 100%;
+    width: 100%;
+    margin-left: auto;
+    padding-top: 3.25em;
+    padding-right: 3.25em;
+    background: #130e0a;
+    overflow-x: hidden;
+    margin-right: -500px;
+    transition: 0.3s;
+  }
+
+  .mobile-menu.active .mobile-menu-panel {
+    margin-right: 0;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu {
+    position: relative;
+    right: auto;
+    transform: translateY(0);
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a {
+    gap: 12px;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a span {
+    position: relative;
+    right: 0;
+    opacity: 1;
+    visibility: visible;
+    color: #808080;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a:hover span {
+    color: white;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a i {
+    margin-bottom: 2px;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a span::before {
+    display: none;
+  }
+
+  .mobile-menu .mobile-menu-panel .menu li a.active span {
+    color: white;
+  }
+
+  .profile-sidebar > div + img {
+    max-width: 50%;
+  }
+
+  .pro-skills-section .pro-skills-content .row .col-md-3 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  .projects-clients .row .col-md-3 {
+    flex: 0 0 auto;
+    width: 33.3333%;
+    margin-bottom: 54px;
+  }
+
+  .legal-notice .legal-notice-dialog .legal-notice-panel {
+    padding: 100px 50px;
+  }
+}
+
+@media (max-width: 426px) {
+  .mobile-menu .mobile-menu-panel {
+    max-width: 75%;
+    margin-right: -250px;
+  }
+
+  .profile-sidebar > div + img {
+    max-width: 75%;
+  }
+
+  .section-subtitle {
+    margin-bottom: 40px;
+  }
+
+  .section-header h1,
+  .section-header h2 {
+    font-size: 38px;
+    line-height: 1.4;
+  }
+
+  .pro-skills-section,
+  .services-section,
+  .pro-experiences-section,
+  .training-section,
+  .about-me-section {
+    padding-bottom: 0;
+  }
+
+  .introduction-content h1 {
+    font-size: 50px;
+    line-height: 1.3;
+  }
+
+  .introduction-content .introduction-facts {
+    gap: 20px;
+  }
+
+  .introduction-content .introduction-facts .introduction-fact-number {
+    font-size: 48px;
+    margin-bottom: 25px;
+  }
+
+  .timeline .timeline-item {
+    padding-left: 50px;
+  }
+
+  .services-list {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-section {
+    padding-top: 40px;
+  }
+
+  .projects-clients .row .col-md-3 {
+    width: 50%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 991.98px) {
+  .profile-sidebar {
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .pro-skills-section .pro-skills-content .row .col-md-3 {
+    width: 33.3333%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+  :root {
+    --sidebar-width: calc(264px + (100vw - 992px) * 0.392);
+  }
+
+  .profile-sidebar {
+    width: var(--sidebar-width);
+    padding: clamp(1.5rem, calc(1.5rem + (100vw - 992px) * 0.0589), 3rem) !important;
+  }
+
+  .responsive-container {
+    max-width: none;
+    padding-left: calc(var(--sidebar-width) + 3em) !important;
+    padding-right: calc(5% + 4.625em) !important;
+  }
+}
